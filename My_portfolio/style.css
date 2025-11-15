@@ -1,0 +1,199 @@
+html{
+    scroll-behavior:smooth;
+    
+}
+body{
+    box-sizing:border-box;
+    margin:0px;
+    padding:0px;
+    background:#0b0c10;
+    color:#66fcf1;
+}
+
+section{
+    scroll-margin-top:150px;
+}
+
+
+.nav-bar {
+    position:fixed;
+    z-index:999;
+    margin:0px;
+    top:0;
+    left:0px;
+    display:flex;
+    justify-content:space-between;
+    width:100%;
+    background:#0b0c10;
+    color:#66fcf1;
+     border-bottom:1px solid #66fcf1;
+}
+.nav-bar .nav-content{
+    display: flex;
+    flex-direction:row;
+    justify-content:space-around;
+    padding:30px;
+   
+}
+.nav-bar .nav-content a{
+   
+    margin:0px 40px;
+    text-decoration:none;
+    color:#66fcf1;
+    font-size:18px;
+    
+}
+.nav-bar .nav-header {
+   padding:0px 40px;
+    color:#66fcf1;
+    
+}
+.nav-bar .nav-content a:hover{
+    color:black;
+}
+
+/*home*/
+
+.home .home-container  h1{
+    width:100%;
+    color:brown;
+    font-size:50px;
+}
+.home-container{
+    margin:250px 0px;
+    text-align:center;
+}
+.home .container h1{
+    color:brown;
+}
+
+/*about*/
+
+.about-container{
+    
+margin:20px;
+padding:50px;
+height:300px;
+}
+.about-container p{
+    margin-top:30px;
+    line-height:2;
+    
+}
+.about-container h1{
+    margin-top:30px;
+    text-align:center;
+}
+
+/*education*/
+
+.education .education-container {
+
+   margin:20px;
+   padding:50px;
+    
+}
+
+.education .education-container h1 {
+
+  text-align:center;
+  margin:70px 0px;
+  font-size:50px;
+
+    
+}
+
+
+
+.education .education-container h3 {
+
+  padding:40px;
+  border: 1px solid #66fcf1;
+  border-radius:50px;
+    
+}
+.contact  img{
+    height:90px;
+
+}
+
+/*skills*/
+
+.skill-container {
+    margin:60px;
+    height:300px;
+}
+
+.skill-container h1{
+    text-align:center;
+    margin:40px 0px;
+}
+
+.skill-container .skills{
+    display:flex;
+    justify-content:space-between;
+    margin:10px 0px;
+    padding:10px 100px;
+    
+}
+
+
+/*projects*/
+
+.project .projects{
+    display:flex;
+    justify-content:center;
+    margin:20px;
+    padding: 40px 0px;
+    
+}
+
+.project .projects h2{
+  
+    margin:10px 30px;
+    border:1px solid rgb(57, 14, 21);
+    padding:10px;
+    border-radius:10px;
+   
+    
+    
+}
+.project .project-header h1{
+  
+    text-align:center;
+     text-decoration:underline;
+    margin-bottom:10px;
+}
+.contact-container{
+    margin: 50px 60px;
+    padding:20px;
+    height:200px;
+    border-top:1px solid#66fcf1;
+
+}
+.contact-container h2{
+    font-size:35px;
+   
+}
+.contact-container .copyright{
+    border-top:1px solid #66fcf1;
+    text-align:center;
+    
+}
+.contact-container.copyright p{
+   padding:10px 0px;
+    margin-bottom:0px;
+}
+
+.contact-container .social {
+ margin:20px 0px;;
+}
+.contact-container  a{
+    color:white;
+    font-size:20px;
+    border:1px solid #66fcf1;
+    border-radius:40px;
+    padding:5px;
+   
+
+}
